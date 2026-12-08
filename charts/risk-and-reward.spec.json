@@ -1,0 +1,58 @@
+{
+  "options": {
+    "color": [
+      "#3D8FD1",
+      "#E07A3F",
+      "#2BB3A3",
+      "#8E6CD8"
+    ],
+    "heading": "Risk and reward: how much each stock swung against what it returned",
+    "height": 320,
+    "labels": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "series": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "theme": "light",
+    "width": 760,
+    "x": [
+      [
+        28
+      ],
+      [
+        37
+      ],
+      [
+        33.1
+      ],
+      [
+        24.5
+      ]
+    ],
+    "xLabel": "Swings in price, % a year (volatility)",
+    "y": [
+      [
+        15
+      ],
+      [
+        8.9
+      ],
+      [
+        14.9
+      ],
+      [
+        17.1
+      ]
+    ],
+    "yLabel": "Return, % a year"
+  },
+  "spec": "bezel-charts/1",
+  "type": "scatter"
+}

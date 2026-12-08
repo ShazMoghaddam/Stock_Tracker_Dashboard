@@ -1,0 +1,36 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Share of trading days that closed higher",
+    "labels": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "max": 60,
+    "suffix": "%",
+    "targets": [
+      50
+    ],
+    "theme": "light",
+    "values": [
+      52.7,
+      51,
+      52.2,
+      54.4
+    ],
+    "width": 760,
+    "zoneLabels": [
+      "More down days",
+      "About even",
+      "More up days"
+    ],
+    "zones": [
+      48,
+      52
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "bullet"
+}
