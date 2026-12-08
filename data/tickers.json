@@ -1,0 +1,6 @@
+{
+  "AAPL":  {"name": "Apple",          "sector": "Technology",          "colour": "#3D8FD1"},
+  "AMZN":  {"name": "Amazon",         "sector": "Retail and cloud",    "colour": "#E07A3F"},
+  "GOOGL": {"name": "Alphabet",       "sector": "Search and advertising", "colour": "#2BB3A3"},
+  "JPM":   {"name": "JPMorgan Chase", "sector": "Banking",             "colour": "#8E6CD8"}
+}

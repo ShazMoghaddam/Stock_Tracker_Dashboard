@@ -1,0 +1,5 @@
+# Charts and the report
+bezel-charts==1.15.0
+pandas>=2.2
+# Downloading prices (data/fetch.py only)
+yfinance>=0.2.50

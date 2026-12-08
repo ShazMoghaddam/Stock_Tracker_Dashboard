@@ -1,0 +1,51 @@
+{
+  "options": {
+    "decimals": 2,
+    "heading": "How closely daily moves line up (1 = always move together, 0 = no link)",
+    "labels": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "max": 1,
+    "min": 0,
+    "rows": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        1,
+        0.59,
+        0.61,
+        0.42
+      ],
+      [
+        0.59,
+        1,
+        0.66,
+        0.41
+      ],
+      [
+        0.61,
+        0.66,
+        1,
+        0.36
+      ],
+      [
+        0.42,
+        0.41,
+        0.36,
+        1
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

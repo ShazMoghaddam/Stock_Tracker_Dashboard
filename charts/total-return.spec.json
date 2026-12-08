@@ -1,0 +1,33 @@
+{
+  "options": {
+    "color": [
+      "#8E6CD8",
+      "#E07A3F",
+      "#2BB3A3",
+      "#3D8FD1"
+    ],
+    "decimals": 0,
+    "heading": "Total return, 3 Jan 2022 to 6 Jun 2025",
+    "horizontal": true,
+    "labels": [
+      "JPMorgan Chase",
+      "Amazon",
+      "Alphabet",
+      "Apple"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        80.8,
+        25.3,
+        20.4,
+        14.1
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

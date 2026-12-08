@@ -1,0 +1,50 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "Return in each calendar year",
+    "labels": [
+      "2022",
+      "2023",
+      "2024",
+      "2025 so far"
+    ],
+    "rows": [
+      "Apple",
+      "Amazon",
+      "Alphabet",
+      "JPMorgan Chase"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        -28.2,
+        49,
+        30.7,
+        -18.4
+      ],
+      [
+        -50.7,
+        80.9,
+        44.4,
+        -2.7
+      ],
+      [
+        -39.1,
+        58.3,
+        36,
+        -8.1
+      ],
+      [
+        -14.5,
+        30.6,
+        44.3,
+        12.1
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

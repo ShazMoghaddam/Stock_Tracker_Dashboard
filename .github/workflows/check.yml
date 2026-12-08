@@ -1,0 +1,39 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Report matches the data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Rebuild charts and report from the committed prices
+        run: python findings/build.py
+
+      - name: Report and README match what was committed
+        run: |
+          if ! git diff --exit-code -- findings/README.md README.md; then
+            echo "::error::The report is out of date. Run: python findings/build.py and commit the result."
+            exit 1
+          fi
+
+      - name: Every chart the report uses exists
+        run: |
+          missing=0
+          for f in $(grep -oE 'charts/[a-z0-9-]+\.svg' findings/README.md README.md | cut -d: -f2 | sort -u); do
+            [ -s "$f" ] || { echo "::error::missing $f"; missing=1; }
+          done
+          exit $missing
