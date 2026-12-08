@@ -29,15 +29,15 @@ plain-English report. Run two commands and the whole thing rebuilds itself with 
 
 <!-- tiles:start -->
 <p align="center">
-  <img src="charts/tile-aapl.svg" width="360" alt="Apple share price, weekly, 3 Jan 2022 to 6 Jun 2025">
-  <img src="charts/tile-amzn.svg" width="360" alt="Amazon share price, weekly, 3 Jan 2022 to 6 Jun 2025">
-  <img src="charts/tile-googl.svg" width="360" alt="Alphabet share price, weekly, 3 Jan 2022 to 6 Jun 2025">
-  <img src="charts/tile-jpm.svg" width="360" alt="JPMorgan Chase share price, weekly, 3 Jan 2022 to 6 Jun 2025">
+  <img src="charts/tile-aapl.svg" width="360" alt="Apple share price, weekly, 3 Jan 2022 to 8 Dec 2026">
+  <img src="charts/tile-amzn.svg" width="360" alt="Amazon share price, weekly, 3 Jan 2022 to 8 Dec 2026">
+  <img src="charts/tile-googl.svg" width="360" alt="Alphabet share price, weekly, 3 Jan 2022 to 8 Dec 2026">
+  <img src="charts/tile-jpm.svg" width="360" alt="JPMorgan Chase share price, weekly, 3 Jan 2022 to 8 Dec 2026">
 </p>
 <!-- tiles:end -->
 
 <!-- as-of:start -->
-*Data from 3 Jan 2022 to 6 Jun 2025.*
+*Data from 3 Jan 2022 to 8 Dec 2026.*
 <!-- as-of:end -->
 
 ---
@@ -45,9 +45,9 @@ plain-English report. Run two commands and the whole thing rebuilds itself with 
 ## Key findings
 
 <!-- key-findings:start -->
-### JPMorgan Chase turned $1,000 into $1,808
+### JPMorgan Chase turned $1,000 into $2,181
 
-From 3 Jan 2022 to 6 Jun 2025, JPMorgan Chase returned 81%, and it was also the calmest of the four. The same $1,000 in each stock ended up as JPMorgan Chase $1,808, Amazon $1,253, Alphabet $1,204, Apple $1,141.
+From 3 Jan 2022 to 8 Dec 2026, JPMorgan Chase returned 118%, and it was also the calmest of the four. The same $1,000 in each stock ended up as JPMorgan Chase $2,181, Apple $1,993, Alphabet $1,983, Amazon $1,522.
 
 ![Growth of $1,000 in each stock](charts/growth-of-1000.svg)
 
@@ -59,7 +59,7 @@ The biggest drop from a high was Amazon's, bottoming out on 28 Dec 2022. All fou
 
 ### More risk didn't mean more reward
 
-Amazon swung the most (39% a year) and JPMorgan Chase the least (26%). For each unit of risk taken, JPMorgan Chase paid back the most.
+Amazon swung the most (37% a year) and JPMorgan Chase the least (25%). For each unit of risk taken, JPMorgan Chase paid back the most.
 
 ![Risk against reward for each stock](charts/risk-and-reward.svg)
 
